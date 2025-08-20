@@ -1,0 +1,257 @@
+
+Player oumicp's turn
+Dice gave 3
+Player oumicp moved to 3
+
+Player unphby's turn
+Dice gave 3
+Player unphby moved to 3
+
+Player sfyuwz's turn
+Dice gave 6
+Player sfyuwz moved to 6
+Wow, sfyuwz discovered a Ladder at 6 → 78
+
+Player sgxrow's turn
+Dice gave 3
+Player sgxrow moved to 3
+
+Player oumicp's turn
+Dice gave 1
+Player oumicp moved to 4
+
+Player unphby's turn
+Dice gave 1
+Player unphby moved to 4
+
+Player sfyuwz's turn
+Dice gave 5
+Player sfyuwz moved to 83
+
+Player sgxrow's turn
+Dice gave 5
+Player sgxrow moved to 8
+
+Player oumicp's turn
+Dice gave 1
+Player oumicp moved to 5
+
+Player unphby's turn
+Dice gave 2
+Player unphby moved to 6
+Wow, unphby discovered a Ladder at 6 → 78
+
+Player sfyuwz's turn
+Dice gave 3
+Player sfyuwz moved to 86
+
+Player sgxrow's turn
+Dice gave 5
+Player sgxrow moved to 13
+Wow, sgxrow discovered a Ladder at 13 → 33
+
+Player oumicp's turn
+Dice gave 2
+Player oumicp moved to 7
+
+Player unphby's turn
+Dice gave 4
+Player unphby moved to 82
+
+Player sfyuwz's turn
+Dice gave 5
+Player sfyuwz moved to 91
+Oh No, sfyuwz encountered a Snake at 91 → 71
+
+Player sgxrow's turn
+Dice gave 2
+Player sgxrow moved to 35
+
+Player oumicp's turn
+Dice gave 3
+Player oumicp moved to 10
+
+Player unphby's turn
+Dice gave 1
+Player unphby moved to 83
+
+Player sfyuwz's turn
+Dice gave 4
+Player sfyuwz moved to 75
+Oh No, sfyuwz encountered a Snake at 75 → 38
+
+Player sgxrow's turn
+Dice gave 5
+Player sgxrow moved to 40
+
+Player oumicp's turn
+Dice gave 1
+Player oumicp moved to 11
+
+Player unphby's turn
+Dice gave 1
+Player unphby moved to 84
+
+Player sfyuwz's turn
+Dice gave 1
+Player sfyuwz moved to 39
+
+Player sgxrow's turn
+Dice gave 2
+Player sgxrow moved to 42
+
+Player oumicp's turn
+Dice gave 5
+Player oumicp moved to 16
+
+Player unphby's turn
+Dice gave 2
+Player unphby moved to 86
+
+Player sfyuwz's turn
+Dice gave 5
+Player sfyuwz moved to 44
+
+Player sgxrow's turn
+Dice gave 3
+Player sgxrow moved to 45
+
+Player oumicp's turn
+Dice gave 5
+Player oumicp moved to 21
+
+Player unphby's turn
+Dice gave 6
+Player unphby moved to 92
+
+Player sfyuwz's turn
+Dice gave 1
+Player sfyuwz moved to 45
+
+Player sgxrow's turn
+Dice gave 2
+Player sgxrow moved to 47
+
+Player oumicp's turn
+Dice gave 3
+Player oumicp moved to 24
+
+Player unphby's turn
+Dice gave 1
+Player unphby moved to 93
+Oh No, unphby encountered a Snake at 93 → 65
+
+Player sfyuwz's turn
+Dice gave 1
+Player sfyuwz moved to 46
+
+Player sgxrow's turn
+Dice gave 5
+Player sgxrow moved to 52
+
+Player oumicp's turn
+Dice gave 2
+Player oumicp moved to 26
+Wow, oumicp discovered a Ladder at 26 → 80
+
+Player unphby's turn
+Dice gave 2
+Player unphby moved to 67
+
+Player sfyuwz's turn
+Dice gave 1
+Player sfyuwz moved to 47
+
+Player sgxrow's turn
+Dice gave 5
+Player sgxrow moved to 57
+
+Player oumicp's turn
+Dice gave 5
+Player oumicp moved to 85
+
+Player unphby's turn
+Dice gave 2
+Player unphby moved to 69
+
+Player sfyuwz's turn
+Dice gave 3
+Player sfyuwz moved to 50
+
+Player sgxrow's turn
+Dice gave 1
+Player sgxrow moved to 58
+Oh No, sgxrow encountered a Snake at 58 → 35
+
+Player oumicp's turn
+Dice gave 4
+Player oumicp moved to 89
+
+Player unphby's turn
+Dice gave 1
+Player unphby moved to 70
+
+Player sfyuwz's turn
+Dice gave 1
+Player sfyuwz moved to 51
+Oh No, sfyuwz encountered a Snake at 51 → 37
+
+Player sgxrow's turn
+Dice gave 6
+Player sgxrow moved to 41
+
+Player oumicp's turn
+Dice gave 5
+Player oumicp moved to 94
+
+Player unphby's turn
+Dice gave 1
+Player unphby moved to 71
+
+Player sfyuwz's turn
+Dice gave 4
+Player sfyuwz moved to 41
+
+Player sgxrow's turn
+Dice gave 3
+Player sgxrow moved to 44
+
+Player oumicp's turn
+Dice gave 5
+Player oumicp moved to 99
+
+Player unphby's turn
+Dice gave 2
+Player unphby moved to 73
+
+Player sfyuwz's turn
+Dice gave 1
+Player sfyuwz moved to 42
+
+Player sgxrow's turn
+Dice gave 1
+Player sgxrow moved to 45
+
+Player oumicp's turn
+Dice gave 6
+Move failed as it would go out of bounds
+
+Player unphby's turn
+Dice gave 4
+Player unphby moved to 77
+Oh No, unphby encountered a Snake at 77 → 70
+
+Player sfyuwz's turn
+Dice gave 2
+Player sfyuwz moved to 44
+
+Player sgxrow's turn
+Dice gave 6
+Player sgxrow moved to 51
+Oh No, sgxrow encountered a Snake at 51 → 37
+
+Player oumicp's turn
+Dice gave 1
+oumicp has won the game!
+
+Game Ended with Player oumicp winning in 16 cycles
